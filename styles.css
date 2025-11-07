@@ -24,6 +24,9 @@ header img {
 header h1 {
 	flex-grow: 1;
 }
+h1{
+	color: blue;
+}
 
 main {
 	display: flex;
